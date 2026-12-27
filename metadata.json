@@ -1,0 +1,6 @@
+{
+  "name": "Smart Calculator Vault",
+  "description": "Secure media vault hidden behind a fully functional calculator interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
